@@ -2,7 +2,7 @@
   "name": "Image Change - 圖片轉檔工具",
   "short_name": "Image Change",
   "description": "本地圖片格式轉換、壓縮、裁切、浮水印工具，支援批次處理",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#0891B2",
@@ -28,7 +28,7 @@
   ],
   "screenshots": [],
   "share_target": {
-    "action": "/",
+    "action": "./",
     "method": "POST",
     "enctype": "multipart/form-data",
     "params": {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'image-change-v1';
+const CACHE_NAME = 'image-change-v2';
 
 const LOCAL_ASSETS = [
   './',
