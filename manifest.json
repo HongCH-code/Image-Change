@@ -1,0 +1,43 @@
+{
+  "name": "Image Change - 圖片轉檔工具",
+  "short_name": "Image Change",
+  "description": "本地圖片格式轉換、壓縮、裁切、浮水印工具，支援批次處理",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0891B2",
+  "orientation": "any",
+  "categories": ["utilities", "photo"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [],
+  "share_target": {
+    "action": "/",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "images",
+          "accept": ["image/*", ".heic", ".heif"]
+        }
+      ]
+    }
+  }
+}
